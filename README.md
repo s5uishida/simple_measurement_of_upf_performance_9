@@ -507,7 +507,7 @@ In this measurement, the UDP payload size is set to 1400 bytes.
 
 ### Load measurement
 
-| # | UPF / Date | UpLink<br>Gbps | <br>Kpps | <br>CPU%[1] | DownLink<br>Gbps | <br>Kpps | <br>CPU%[1] |
+| # | UPF / Date | UpLink<br>Gbps | <br>Kpps | (VM-TG)<br>CPU%[1] | DownLink<br>Gbps | <br>Kpps | (VM-TG)<br>CPU%[1] |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a-1 | Open5GS UPF v2.7.5 (TUN)<br>2025.06.01 | Tx:1.79<br>Rx:1.25 | Tx:150.04<br>Rx:107.98 | 1.8 | Tx:1.73<br>Rx:1.19 | Tx:149.44<br>Rx:100.23 | 2.19 |
 | a-2 | Open5GS UPF v2.7.5 (TAP)<br>2025.06.01 | Tx:1.79<br>Rx:1.2 | Tx:150.33<br>Rx:104.09 | 1.71 | Tx:1.74<br>Rx:1.21 | Tx:150.01<br>Rx:102.41 | 2.18 |
